@@ -33,6 +33,18 @@
 
 //6) git add . - Add all the files in your local git
 
+/*OR
+
+for Specific files
+
+git add tests/github.spec.ts
+
+7) git commit -m "added one file under login page"
+   7.1 - Switch to the master branch - git checkout master
+   7.2 - Pull all the latest changes from remote master branch to local master - git pull origin master
+   7.3 - Switched back to your feature - git checkout LoginPage
+   7.4 - Merge master branch to LoginPage branch - git merge master*/
+
 
 
 
