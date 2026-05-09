@@ -44,7 +44,7 @@ git add tests/github.spec.ts
    7.2 - Pull all the latest changes from remote master branch to local master - git pull origin master
    7.3 - Switched back to your feature - git checkout LoginPage
    7.4 - Merge master branch to LoginPage branch - git merge master*/
-
+//8) Push the change to the remote branch - git push origin LoginPage
 
 
 
