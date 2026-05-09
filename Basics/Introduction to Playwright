@@ -1,0 +1,86 @@
+
+//Document URL for Playwright : playwright.dev/docs/locators              
+                         
+                         
+                         //First Topic
+
+// Intsallation
+//Structure of th PW Framework
+
+// 1. Nodejs - npm - It's server and to understand the node filename.js/ts
+// 2. Editor
+// 3. Typrscript
+// 4. tsx - Typescript executor
+// 5. Playwright - Test Automation tool
+
+//npm stands for node Packaging Manager
+//npx stand for node packaging executor
+
+// 5. Playwright - To install the Playwright with command
+
+//Command -----  npm init playwright
+
+//To run the test in playwright
+
+//Command : npx playwright test
+
+//If you want to run the test cases for specific browser then run the below commnd
+
+//Command : npx playwright test --browser=chrome
+
+//=====================================================================================
+
+                     //Second Topic
+
+// 2. Playwright fully Parellel and workers
+
+// a) fullyparellel=true and workers=1 - Sequential Order
+
+// b) fullyparellel=false and workers=1 - Sequential Order
+
+// c) fullyparellel=false and workers>1 - test files will execute in a parellel mode but 
+// test cases inside the test file will be executed in sequential order.
+
+// d) fullyparellel=true and workers>1 - test cases inside the files will execute in 
+// parellel mode and test files will execute in sequential order.
+
+//Command if you want to see the execution with files: npx playwright test --reporter=list
+
+//If you want to see the browser using headless then add the property headless: false into the 
+//playwright.config.ts file
+//Otherwise run the below command 
+//Command headed mode: npx playwright test --headed
+
+
+//If you want to check the report then use the below command
+
+//Commnd: npx playwright show-report
+
+//=====================================================================================
+
+                    // Third Topic
+
+// Architecture of Playwright : Playwright makes connection with websockets server means node js
+and send the request as per the test case whether it's failed or passed.
+// test() -
+// async-await
+
+//Diffrence between Selenium and Playwright
+
+//Selenium: Selenium uses the HTTP connection. For every request selenium makes 
+different HTTP request.
+//Playwright: Playwright uses the websockets server means nodejs . For all requests, playwright
+ uses the same websocket. That's why the speed is high as compared to Selenium.
+
+ ======================================================================================
+
+                          // async await
+
+ //async ------ Function level
+ //await ------step level
+ //page -------browser fixture
+
+ //Asynchronous ------- To run the code not in sequential order.
+ //Synchronous -------- To run the code in Sequential order.                    
+
+  ======================================================================================
